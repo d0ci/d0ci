@@ -1,11 +1,11 @@
 <div align="center">
 
 ```
- __   ______  _   _ _____     _   _    _    __  __ _____
- \ \ / / __ \| | | |  __ \   | \ | |  / \  |  \/  | ____|
-  \ V / |  | | | | | |__) |  |  \| | / _ \ | |\/| |  _|
-   | || |__| | |_| |  _  /   | |\  |/ ___ \| |  | | |___
-   |_| \____/ \___/|_| \_\   |_| \_/_/   \_\_|  |_|_____|
+     _     ___             _ 
+  __| |   / _ \     ___   (_)
+ / _` |  | | | |   / __|  | |
+| (_| |  | |_| |  | (__   | |
+ \__,_|   \___/    \___|  |_|
 ```
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Student;Programming+%C2%B7+Security+%C2%B7+AI;Building+personal+projects+and+self-hosted+setups" alt="Typing SVG"/>
